@@ -1,0 +1,5 @@
+---
+
+openmediavault_packages:
+    - openmediavault-keyring
+    - openmediavault

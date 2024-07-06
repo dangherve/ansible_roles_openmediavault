@@ -9,7 +9,7 @@
 
 - name: Add specified repository into sources list
   apt_repository:
-    repo: deb https://packages.openmediavault.org/public {{openmediavault_version}} main
+    repo: deb https://packages.openmediavault.org/public {{ openmediavault_version }} main
     state: present
 
 
